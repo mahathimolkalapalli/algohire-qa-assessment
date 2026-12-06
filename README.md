@@ -22,7 +22,6 @@
 - `automation/` — Newman CLI automation setup and README for running core API flows with environment variables
 
 ## Walkthrough Video (≤ 3 Minutes)
-- **Video Link:** [Add Google Drive or Loom link with view access tomorrow]
-
+- **Video Link:** https://drive.google.com/file/d/1bnYWnVQrT_O4C-aRXIc0RC-iQvedImGL/view?usp=sharing
 ## AI Tools Disclosure
 I used Google Gemini as a productivity assistant to organize report structure, verify SQL syntax, and refine Postman test assertions. Every exploratory session, bug reproduction, DevTools trace, API request/response, and SQL query output in this repository was executed and independently verified by me on my local environment.cd automation
